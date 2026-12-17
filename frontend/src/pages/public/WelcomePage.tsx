@@ -7,8 +7,8 @@ export function WelcomePage() {
 
   return (
     <div className="page page--centered">
-      <div className="brand">
-        <img src="/icons/icon.svg" alt="" />
+      <div className="brand brand--hero">
+        <img src="/icons/logo-carimbo.svg" alt="" width={80} height={80} />
         Fideliz
       </div>
       <div className="stack">

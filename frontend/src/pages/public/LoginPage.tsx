@@ -34,7 +34,7 @@ export function LoginPage() {
   return (
     <div className="page page--centered">
       <Link to="/" className="brand" style={{ textDecoration: 'none' }}>
-        <img src="/icons/icon.svg" alt="" />
+        <img src="/icons/logo-carimbo.svg" alt="" width={48} height={48} />
         Fideliz
       </Link>
       <div className="page-header">

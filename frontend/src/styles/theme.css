@@ -1,9 +1,15 @@
 /*
  * Design tokens do Fideliz.
- * As cores vêm das propostas de logo (branding/logos). Quando a logo final for escolhida,
- * troque SÓ este arquivo — nenhum componente usa cor solta.
+ * Logo oficial: "3. Carimbo" (branding/logos/03-carimbo.svg) — selo coral com estrela roxa.
+ * As cores da interface vêm dela: roxo (estrela) = primary, coral (selo) = accent.
+ * Para ajustar a marca, troque SÓ este arquivo — nenhum componente usa cor solta.
  */
 :root {
+  /* Marca (Carimbo) */
+  --color-brand-coral: #ff6b5b;
+  --color-brand-star: #6c3ce1;
+  --color-brand-name: var(--color-brand-star);
+
   --color-primary: #6c3ce1;
   --color-primary-strong: #4b22b8;
   --color-primary-soft: #e7e1fb;
