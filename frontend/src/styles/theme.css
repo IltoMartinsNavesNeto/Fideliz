@@ -1,0 +1,45 @@
+/*
+ * Design tokens do Fideliz.
+ * As cores vêm das propostas de logo (branding/logos). Quando a logo final for escolhida,
+ * troque SÓ este arquivo — nenhum componente usa cor solta.
+ */
+:root {
+  --color-primary: #6c3ce1;
+  --color-primary-strong: #4b22b8;
+  --color-primary-soft: #e7e1fb;
+  --color-accent: #ff6b5b;
+  --color-accent-soft: #ffe3df;
+  --color-ink: #1e1b3a;
+  --color-ink-muted: #5b5675;
+  --color-background: #f6f4fc;
+  --color-surface: #ffffff;
+  --color-border: #e3def2;
+  --color-success: #1a8f5a;
+  --color-success-soft: #ddf5ea;
+  --color-danger: #c4352a;
+  --color-danger-soft: #fde4e1;
+  --color-on-primary: #ffffff;
+
+  --font-family: 'Segoe UI', system-ui, -apple-system, Roboto, Arial, sans-serif;
+  --font-size-small: 0.875rem;
+  --font-size-body: 1rem;
+  --font-size-title: 1.375rem;
+  --font-size-hero: 2rem;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+
+  --radius-small: 10px;
+  --radius-medium: 16px;
+  --radius-large: 24px;
+  --radius-full: 999px;
+
+  --shadow-card: 0 2px 12px rgba(30, 27, 58, 0.07);
+  --touch-target: 48px;
+  --bottom-nav-height: 68px;
+  --content-max-width: 560px;
+}
