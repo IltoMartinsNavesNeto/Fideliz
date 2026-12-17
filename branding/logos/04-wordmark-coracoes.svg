@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 140" width="300" height="140">
+  <g font-family="'Segoe UI', Arial, sans-serif" font-size="76" font-weight="800" fill="#6C3CE1" text-anchor="middle">
+    <text x="42" y="118">F</text><text x="80" y="118">ı</text><text x="118" y="118">d</text>
+    <text x="164" y="118">e</text><text x="200" y="118">l</text><text x="226" y="118">ı</text><text x="262" y="118">z</text>
+  </g>
+  <path transform="translate(80 50)" d="M0 6 C0 -2 -12 -2 -12 6 C-12 13 0 19 0 22 C0 19 12 13 12 6 C12 -2 0 -2 0 6z" fill="#FF6B5B"/>
+  <path transform="translate(226 50)" d="M0 6 C0 -2 -12 -2 -12 6 C-12 13 0 19 0 22 C0 19 12 13 12 6 C12 -2 0 -2 0 6z" fill="#FF6B5B"/>
+</svg>

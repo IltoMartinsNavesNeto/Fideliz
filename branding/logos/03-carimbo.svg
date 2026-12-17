@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs><path id="arc" d="M100,100 m-68,0 a68,68 0 1,1 136,0 a68,68 0 1,1 -136,0"/></defs>
+  <circle cx="100" cy="100" r="94" fill="#FF6B5B"/>
+  <circle cx="100" cy="100" r="88" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="4 5"/>
+  <circle cx="100" cy="100" r="52" fill="#FFFFFF"/>
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="800" letter-spacing="3" fill="#FFFFFF">
+    <textPath href="#arc" startOffset="0">FIDELIZ • FIDELIDADE QUE RECOMPENSA •</textPath>
+  </text>
+  <path d="M100 66 l10 21 23 3 -17 16 4 23 -20 -11 -20 11 4 -23 -17 -16 23 -3z" fill="#6C3CE1"/>
+</svg>
